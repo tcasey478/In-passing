@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>A reader&#x27;s copy | In passing</title>
+  <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="site">
+    <header class="site-header">
+      <a class="site-title" href="index.html">In passing</a>
+      <nav aria-label="Main navigation">
+        <a href="about.html">About</a>
+        <a href="sources.html">Sources</a>
+      </nav>
+    </header>
+    <main id="main">
+      <div class="encounter-page kafka-nabokov-page">
+        <article>
+          <h1>Nabokov’s annotated copy</h1>
+          <p class="author">Vladimir Nabokov / Franz Kafka</p>
+          <section id="uneasy-annotation" class="object-encounter">
+            <div class="annotated-sheet" id="insect-drawing">
+              <img class="document-shot" src="images/nabokov-annotated-copy.webp" alt="First page of the English translation of Kafka's The Metamorphosis annotated by Vladimir Nabokov: a word in the opening is crossed out, handwritten changes cover the page, and two insect drawings appear above" loading="eager">
+              <a class="annotation-hotspot hotspot-word" href="kafka-text.html#opening" aria-label="the annotated opening: Kafka's original German text"></a>
+              <a class="annotation-hotspot hotspot-drawing" href="kafka-cover.html#cover-image" aria-label="the insect drawing: Kafka's letter about the cover"></a>
+            </div>
+            <p class="caption">Nabokov's annotations and insect drawings in the Muir translation of <em>The Metamorphosis</em> (Modern Library, 1952). Facsimile published in <em>Lectures on Literature</em> (1980), p. 250 · Berg Collection, New York Public Library.</p>
+            <button type="button" class="text-button" data-dialog-open="nabokov-sheet-dialog">Enlarge</button>
+            <dialog id="nabokov-sheet-dialog" class="image-dialog" aria-label="Enlarged annotated page">
+              <button type="button" class="close-dialog" data-dialog-close>Close</button>
+              <h2>Nabokov's annotated copy</h2>
+              <img src="images/nabokov-annotated-copy.webp" alt="Enlarged page with Nabokov's corrections and insect drawings">
+              <p><a href="kafka-text.html#opening">Die Verwandlung</a> · <a href="kafka-cover.html#cover-image">Cover and correspondence</a></p>
+            </dialog>
+            <p class="source-note"><a href="sources.html#kafka-nabokov">Facsimile and collection sources</a></p>
+          </section>
+        </article>
+        <aside class="encounter-aside">
+          <section>
+            <p class="fragment-link"><a href="kafka-text.html#opening">Als Gregor Samsa eines Morgens…</a></p>
+          </section>
+          <section>
+            <p class="fragment-link"><a href="kafka-cover.html#cover-image">Das Insekt selbst kann nicht gezeichnet werden.</a></p>
+          </section>
+          <section>
+            <p class="fragment-link"><a href="kafka-lecture.html#gregors-wings">Wings</a></p><p class="fragment-link"><a href="nabokov-butterflies.html#cabinet">Nabokov’s butterfly specimens</a></p>
+          </section>
+        </aside>
+      </div>
+    </main>
+    <footer class="site-footer">
+      <a href="index.html">Return to Beginning</a>
+      <a href="index.html" data-random>A Chance Encounter</a>
+    </footer>
+  </div>
+</body>
+</html>
