@@ -443,3 +443,37 @@ blockquote{margin:30px 0;font-size:21px;line-height:1.65;border-left:1px solid v
 .video-container{position:relative;aspect-ratio:16/9;width:100%;background:var(--rule)}
 .video-container iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 .original-film-scene figcaption{margin:12px 0 0;line-height:1.7}
+
+/* Encounter navigation: text cues are subordinate to the objects and passages. */
+.word-link {text-decoration:underline;text-decoration-color:rgba(113,48,67,.42);text-underline-offset:.19em;text-decoration-thickness:1px;border:0;}
+.word-link:hover,.word-link:focus-visible {text-decoration-color:var(--wine);text-decoration-thickness:2px;}
+.detail-note {font-size:14px!important;line-height:1.65!important;color:var(--subtle);max-width:66ch;margin:18px 0 24px;}
+.link-cue {display:block;font-size:12px!important;line-height:1.4!important;color:var(--subtle);font-style:normal;margin-top:3px;}
+.entry-cue {margin:0 16px 8px 0!important;line-height:1.3!important;}
+.encounter-links {gap:8px 16px;}
+.single-encounter {grid-template-columns:minmax(0,760px);}
+.parallel-encounter {grid-template-columns:minmax(0,1fr);gap:30px;}
+.parallel-encounter>article {min-width:0;max-width:none;}
+.parallel-encounter .parallel-text {display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:start;}
+.parallel-encounter .parallel-poem {font-size:clamp(15px,1.7vw,21px);line-height:1.45;min-width:0;}
+.parallel-encounter .parallel-poem p {margin-bottom:22px;}
+.parallel-label {font-size:13px;font-weight:normal;color:var(--subtle);border-bottom:1px solid var(--rule);padding-bottom:8px;margin:0 0 18px;}
+.parallel-encounter #listening {margin:0 0 30px;}
+.parallel-encounter #listening h2 {font-size:17px;margin-bottom:7px;}
+.parallel-encounter #listening audio {width:min(100%,420px);}
+.parallel-encounter #listening .source-note {margin-top:6px;}
+.parallel-encounter .encounter-aside {padding-top:0;}
+.translation-aid {margin:28px 0;font-size:16px;line-height:1.65;max-width:70ch;}
+.translation-aid summary {color:var(--wine);cursor:pointer;margin-bottom:15px;}
+.translation-aid p {margin:0 0 14px;}
+@media(min-width:901px){
+ .site:has(.homepage) .link-cue{font-size:.9cqw!important;}
+ .site:has(.homepage) .entry-cue{margin:0 .8cqw .3cqw 0!important;}
+ .site:has(.homepage) .encounter-links{gap:.5cqw;}
+}
+@media(max-width:650px){
+ .parallel-encounter .parallel-text{grid-template-columns:1fr;gap:22px;}
+ .parallel-encounter .parallel-poem{font-size:18px;}
+ .parallel-encounter #listening{position:sticky;top:0;background:var(--paper);z-index:3;padding:10px 0;border-bottom:1px solid var(--rule);}
+ .parallel-encounter #listening .source-note{font-size:11px!important;}
+}
