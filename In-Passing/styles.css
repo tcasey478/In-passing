@@ -477,3 +477,66 @@ blockquote{margin:30px 0;font-size:21px;line-height:1.65;border-left:1px solid v
  .parallel-encounter #listening{position:sticky;top:0;background:var(--paper);z-index:3;padding:10px 0;border-bottom:1px solid var(--rule);}
  .parallel-encounter #listening .source-note{font-size:11px!important;}
 }
+
+/* Keep the original asymmetrical desktop composition, but let credits and
+   pathway descriptions take up their own space instead of overlapping. */
+@media (min-width: 901px) {
+  .site:has(.homepage) {
+    display: flex;
+    flex-direction: column;
+    min-height: 100dvh;
+    aspect-ratio: auto;
+    padding: 2.083333cqw 0 1.4cqw;
+  }
+  .site:has(.homepage) > main,
+  .site:has(.homepage) .homepage {
+    position: static;
+    inset: auto;
+    height: auto;
+    width: 100%;
+  }
+  .site:has(.homepage) > main { flex: 1; }
+  .site:has(.homepage) .homepage { padding: 6.5cqw 3.611111% 4cqw; }
+  .site:has(.homepage) .site-header {
+    position: static; inset: auto; height: auto;
+    display: flex; justify-content: space-between; align-items: flex-start;
+    margin: 0 3.472222%; pointer-events: auto;
+  }
+  .site:has(.homepage) .site-title,
+  .site:has(.homepage) .site-header nav { position: relative; inset: auto; }
+  .site:has(.homepage) .home-top,
+  .site:has(.homepage) .home-bottom { display: grid; align-items: start; }
+  .site:has(.homepage) .home-top { grid-template-columns: minmax(0, 55fr) minmax(0, 37.5fr); gap: 3.68cqw; }
+  .site:has(.homepage) .home-bottom { grid-template-columns: minmax(0,25.694444fr) minmax(0,60.416667fr); gap: 8.194444cqw; margin-top: 4.4cqw; }
+  .site:has(.homepage) .home-top > section,
+  .site:has(.homepage) .home-bottom > section { display: block; min-width: 0; }
+  .site:has(.homepage) .home-top > section:first-child { padding-top: 2.8cqw; }
+  .site:has(.homepage) .home-kafka { max-width: none; }
+  .site:has(.homepage) .home-top > section:first-child .large-excerpt,
+  .site:has(.homepage) .home-kafka .medium-excerpt,
+  .site:has(.homepage) .home-bottom > section .rilke-excerpt {
+    position: static; inset: auto; width: auto; max-width: none;
+    white-space: normal; margin: 0 0 2.3cqw;
+  }
+  .site:has(.homepage) .home-kafka .medium-excerpt { margin-bottom: 2.8cqw; }
+  .site:has(.homepage) .home-top > section:first-child .attribution,
+  .site:has(.homepage) .home-kafka .attribution,
+  .site:has(.homepage) .home-bottom > section .attribution {
+    position: static; inset: auto; width: auto; margin: 0 0 1cqw;
+    overflow-wrap: break-word;
+  }
+  .site:has(.homepage) .home-top > section:first-child .encounter-links,
+  .site:has(.homepage) .home-kafka .encounter-links,
+  .site:has(.homepage) .home-bottom > section .encounter-links {
+    position: static; inset: auto; width: auto; margin: 0; gap: .6cqw 1.1cqw;
+  }
+  .site:has(.homepage) .entry-cue { min-width: 0; max-width: 100%; overflow-wrap: break-word; }
+  .site:has(.homepage) .home-manuscript { position: static; inset: auto; width: 100%; margin: 1.3cqw 0 0; }
+  .site:has(.homepage) .site-footer {
+    position: static; inset: auto; width: auto; margin: auto 3.472222% 0;
+    gap: 1cqw; flex-wrap: wrap;
+  }
+}
+
+/* Discreet homepage translation credit; pathway descriptions are hover cues. */
+.homepage .home-translator-credit {font-size:.72em;color:var(--subtle);}
