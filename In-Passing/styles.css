@@ -540,3 +540,12 @@ blockquote{margin:30px 0;font-size:21px;line-height:1.65;border-left:1px solid v
 
 /* Discreet homepage translation credit; pathway descriptions are hover cues. */
 .homepage .home-translator-credit {font-size:.72em;color:var(--subtle);}
+
+/* Individual encounter refinements: primary texts and archival objects. */
+.kafka-nabokov-page .annotated-sheet {width: min(100%, 600px);}
+.kafka-text-page .kafka-translation {margin: 24px 0 28px;}
+.kafka-text-page .translation-credit {font-size: 13px; line-height: 1.55; color: var(--subtle); margin: 0 0 8px;}
+.rousseau-page {grid-template-columns: minmax(0, 980px);}
+.rousseau-page > article {min-width: 0;}
+.rousseau-page #painting .archive-figure .image-button {width: 100%;}
+.rousseau-page #painting .archive-figure .painting-image {display: block; width: 100%; height: auto; max-height: none;}
